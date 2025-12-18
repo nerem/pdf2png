@@ -1,0 +1,46 @@
+{
+  "name": "@nerem/pdf2png",
+  "version": "1.0.0",
+  "description": "Convert PDF files to PNG images with customizable DPI and page selection",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "pdf2png": "./bin/pdf2png.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "pdf",
+    "png",
+    "convert",
+    "cli",
+    "typescript",
+    "pdf-to-png",
+    "image-conversion"
+  ],
+  "author": "Felix Kammerlander",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "commander": "^11.0.0",
+    "pdf-to-png-converter": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.0",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist/",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ]
+}
